@@ -1,0 +1,9 @@
+co\unicauca\microkernel\report\pipeline\PluginStage.class
+co\unicauca\microkernel\report\pipeline\TransformDateStage.class
+co\unicauca\microkernel\report\core\Main.class
+co\unicauca\microkernel\report\pipeline\ValidationStage.class
+co\unicauca\microkernel\report\pipeline\PipelineStage.class
+co\unicauca\microkernel\report\pipeline\SortStage.class
+co\unicauca\microkernel\report\pipeline\UpperCaseStage.class
+co\unicauca\microkernel\report\pipeline\FilterStage.class
+co\unicauca\microkernel\report\pipeline\ReportPipeline.class

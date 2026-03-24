@@ -1,0 +1,9 @@
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\core\Main.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\FilterStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\PipelineStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\PluginStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\ReportPipeline.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\SortStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\TransformDateStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\UpperCaseStage.java
+C:\Users\ASUS\Documents\NetBeansProjects\Microkernel-report-core\src\main\java\co\unicauca\microkernel\report\pipeline\ValidationStage.java
